@@ -1,0 +1,7 @@
+.env
+*.csv
+*.npz
+*.png
+results_report.html
+run_settings.json
+__pycache__/
