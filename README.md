@@ -4,6 +4,7 @@ Authored by Maddie Christianson, Alexis Nikolich, and Corinne Smith
 A Python model that uses real tracked space debris data to find where a circular net would capture the most debris, when to release it, and which ground launch site could deliver it there. 
 
 # **The Report:**
+  *The report includes our results. Results are also viewable on our page here:*
 
 # What the project does: 
 1. Loads current debris elements from Space-Track (~8,000 objects within 400-1,200km in altitude)
