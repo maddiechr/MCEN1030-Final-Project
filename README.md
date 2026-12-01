@@ -50,22 +50,30 @@ Data files are not stored in this repository due to size. Space-Track asks users
 The analysis in this repository used the catalog downloaded on 2026-11-18 at 8:43 PM Mountain Standard Time (2026-11-19 03:43 UTC) saved as **live_space_debris.csv**
 
 # Running the Analysis
-In VS Code terminal run: 
+
+**First time setup for new user (only once)**
+
+After cloning the GitHub repo and opening it in VS Code run:
+```
+python -m venv .venv
+```
+Install required libraries,
+```
+.\.venv\Scripts\python.exe -m pip install numpy pandas requests sgp4 matplotlib
+```
+Download the latest debris data --> through the terminal:
 ```
 .\.venv\Scripts\python.exe download.py --update-live
 ```
-to successfully download a live_space_debris.csv file
+*saves as 'live_space_debris.csv' file*
 
-Then (in the same terminal) run:
+Run simulation (same terminal):
 ```
 .\.venv\Scripts\python.exe run.py
 ```
 The download.py --update-live allows for run.py to recognize the file and finish the simulation.
 
-Put *live_space_debris.csv* in the folder config.py expects then run: 
-```
-python run.py
-```
+
 The first run will take several minutes. It prints a self-test result, one block per release time, the best net, the launch-site table and a recommended launch, then writes the files listed below. 
 
 To only run the hit self test: 
