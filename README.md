@@ -50,6 +50,7 @@ Data files are not stored in this repository due to size. Space-Track asks users
 The analysis in this repository used the catalog downloaded on 2026-11-18 at 8:43 PM Mountain Standard Time (2026-11-19 03:43 UTC) saved as **live_space_debris.csv**
 
 # Running the Analysis
+*live_space_debris.csv* file download (paste into browser) : https://www.space-track.org/basicspacedata/query/class/gp/OBJECT_TYPE/DEBRIS/DECAY_DATE/null-val/format/csv
 Put *live_space_debris.csv* in the folder config.py expects then run: 
 ```
 python run.py
