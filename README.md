@@ -76,6 +76,13 @@ The download.py --update-live allows for run.py to recognize the file and finish
 
 The first run will take several minutes. It prints a self-test result, one block per release time, the best net, the launch-site table and a recommended launch, then writes the files listed below. 
 
+Retrieving HTML file, run:
+```
+Get-ChildItem -Recurse -Filter *.html
+```
+Refresh the code explorer tab and open the docs dropdown
+index.html should be inside, right click and hit 'reveal in file explorer' this should open a webpage with results.
+
 To only run the hit self test: 
 ```
 python test_net.py
