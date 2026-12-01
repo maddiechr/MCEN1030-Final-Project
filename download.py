@@ -32,7 +32,7 @@ LOGIN_URL = "https://www.space-track.org/ajaxauth/login"
 QUERY = "https://www.space-track.org/basicspacedata/query/"
 DATA_DIR = INPUT_FILE.parent          # downloads go next to live_space_debris.csv
 
-
+# login prompt asking user for username (email) and password
 def login():
     """Log in once and return the session."""
     user = os.getenv("SPACETRACK_USER") or input("Space-Track email: ")
@@ -42,7 +42,7 @@ def login():
     response.raise_for_status()
     return session
 
-
+# downloads csv file of space debris from space track
 def fetch_csv(session, url):
     """Download one CSV and check that it looks right."""
     response = session.get(url, timeout=300)
