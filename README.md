@@ -1,4 +1,4 @@
-# MCEN1030-Final-Project
+# Space Debris Destroyers - MCEN 1030 Final Project
 Authored by Maddie Christianson, Alexis Nikolich, and Corinne Smith 
 
 A Python model that uses real tracked space debris data to find where a circular net would capture the most debris, when to release it, and which ground launch site could deliver it there. 
