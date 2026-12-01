@@ -106,13 +106,6 @@ space_debris_history_7d.csv
 ```
 For each object with two element sets, the older set is predicted forward to the newer set's epoch and compared with the newer set's position at its own epoch. Result: about 24 hours after an element's set epoch, median position error is 0.20 km and the 95th percentile is 0.98 km. The reference is a newer SGP4 fit, not a direct observation, and the sample is a subset of objects. 
 
-# Results
-* Best release time:
-* Best net location:
-* Captures vs. random baseline (at radius 25km):
-* Results at several radii:
-* Recommended launch site: 
-* Recommended launch window:
 # Files in This Repository
 | File | Purpose |
 | --- | --- |
