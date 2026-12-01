@@ -1,22 +1,3 @@
-"""Space debris net-placement project: minimum viable version.
-
-What it does
-  1. Loads debris orbits from live_space_debris.csv (Space-Track GP/OMM CSV).
-  2. Predicts every object's position every few seconds for a short window,
-     for several possible net RELEASE TIMES, using SGP4.
-  3. For each release time, scores candidate circular net placements by how many
-     debris paths cross the net, and compares them with RANDOM placements.
-  4. Picks the best placement and sweeps the net radius.
-  5. Finds the launch site that reaches the best placement's orbital plane most cheaply.
-  6. Tracks the captured debris (plus a background sample) for 24+ hours.
-  7. Saves CSV files, PNG plots, and a one-page HTML report (results_report.html).
-
-Run:  python debris_net_mvp.py        (from VS Code or a terminal)
-Install: python -m pip install numpy pandas sgp4 matplotlib
-Frames: SGP4 outputs TEME coordinates (km, km/s), Earth-centered, roughly inertial.
-Model limits are listed in the README text printed at the end of main().
-"""
-
 from pathlib import Path
 
 
