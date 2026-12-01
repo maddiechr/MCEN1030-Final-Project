@@ -30,11 +30,11 @@ A Python model that uses real tracked space debris data to find where a circular
 * Net radii at or below ~1km are within SGP4 error and should not be trusted.
 
 # Setup
-*Requires Python 3.9 or newer* 
-Packages: numpy, pandas, matplotlib, sgp4, requests
+*Requires Python 3.9 or newer* | Packages: numpy, pandas, matplotlib, sgp4, requests
 # Getting the Data
 Data comes from Space-Track, a free account is required. 
 Account password is not stated in any files, instead it is set as environment variables for your terminal session. 
+
 Powershell: 
 ```
 $env:SPACETRACK_USER = "you@email.com"
