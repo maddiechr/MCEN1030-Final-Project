@@ -88,7 +88,7 @@ To only run the hit self test:
 python test_net.py
 ```
 # Settings
-All settings are included in *config.py*. The ones most likely to be changed are: 
+All settings are included in *configuration.py*. The ones most likely to be changed are: 
 | Setting | Meaning |
 | --- | -- |
 | FIXED_BASE_TIME | Clock time everything is measured from. Set to 2026-11-19T04 : 00:00+00:00, just after data downloaded. Keep this time matched to the CSV. *None* uses the current time, changing results each run. |
@@ -100,7 +100,7 @@ All settings are included in *config.py*. The ones most likely to be changed are
 |TRACK_HOURS | How long captured objects are followed |
 
 # Reproducibility
-The same CSV, config.py, and FIXED_BASE_TIME give the same results. Every run writes run_setting.json with the settings and input file date it used. Random choices use RANDOM_SEED. 
+The same CSV, configuration.py, and FIXED_BASE_TIME give the same results. Every run writes run_settings.json with the settings and input file date it used. Random choices use RANDOM_SEED. 
 
 # Output Files
 Written by run.py: 
@@ -120,7 +120,7 @@ Written by run.py:
 | plot_1 to plot_9 | Altitude vs. inclination, search vs. baseline, radius sweep, release time, net view, launch sites, ground tracks, cloud spread, captured altitude |
 | results_report.html | All of the above in one page; open it in a browser |
 
-Written by sgp4.py: 
+Written by sgp4error.py: 
 | File | Contents |
 | --- | --- |
 | sgp4_error_summary.csv | Median, 95th percentile and maximum error by time since epoch, split into along-track, radial and cross-track |
